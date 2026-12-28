@@ -84,13 +84,17 @@ Portfolio optimization framework using predictive models and financial time-seri
 
 ## 🤖 GenAI & System Design
 
+**LexiSense – Multi-Model Sentiment Pipeline**
+Multi-model sentiment analysis pipeline exploring different models and approaches for sentiment classification, comparison, and evaluation.  
+🔗 https://github.com/AyushmanGHub/LexiSense-Multi-Model-Sentiment-Pipeline
+
+**LexiSense – Multi-Model Sentiment Pipeline**
+Multi-model sentiment analysis pipeline exploring different models and approaches for sentiment classification, comparison, and evaluation.  
+🔗 https://github.com/AyushmanGHub/LexiSense-Multi-Model-Sentiment-Pipeline
+
 **LectureAI – Personal Lecture Assistant**  
 Agentic AI system that transforms lecture videos into interactive learning experiences with chatbot, summaries, mind maps, and assessments.  
 🔗 https://github.com/AyushmanGHub/LectureAI_-_Personal_Lecture_Assistant  
-
-**Streamlit Portfolio with AI Assistant**  
-Interactive portfolio with integrated AI agent (ResAgent) for dynamic query answering and real-time interaction.  
-🔗 https://github.com/AyushmanGHub/APortfolio  
 
 
 ## 🧠 Deep Learning
